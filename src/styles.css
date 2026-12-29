@@ -80,3 +80,5 @@ svg { display: block; fill: currentColor; }
 .results [aria-pressed='true'] small { background: var(--c); }
 .results [aria-pressed='false'] span { color: #6a635c; }
 .review footer { width: 100%; padding: 16px 20px 20px; }
+.actions { bottom: 76px; }
+.review footer { padding-bottom: 76px; }
